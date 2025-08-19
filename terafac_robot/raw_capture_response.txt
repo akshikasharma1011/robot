@@ -1,0 +1,1 @@
+{"command":{"command":"capture_image"},"status":"capture command sent"}
